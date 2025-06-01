@@ -1,0 +1,16 @@
+{
+  "faction": "Humans",
+  "name": "Humans Army C (Pegasus Charge)",
+  "army_rows": [
+    { "unit_id": "PegasusLord", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "CityGuard", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "FootSoldiers", "unit_size": "LEGION", "number": 1 },
+    { "unit_id": "MarksmenCrossbows", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Paladins", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "OgreGuard", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "IronCannon", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "HighPaladinOnHorse", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "VeteranDuelist", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "HorseArchers", "unit_size": "REGIMENT", "number": 3 }
+  ]
+}

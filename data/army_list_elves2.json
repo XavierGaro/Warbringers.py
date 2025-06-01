@@ -1,0 +1,11 @@
+{
+  "faction": "Elves",
+  "name": "Elves Army B (Noble Lord Lead)",
+  "army_rows": [
+    { "unit_id": "NobleLordOnHorse", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "ElvenWarriors", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "ElvenLancers", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "ElvenArchers", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Treants", "unit_size": "REGIMENT", "number": 1 }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "faction": "Undead",
+  "name": "Undead Army A (Relentless Advance)",
+  "army_rows": [
+    { "unit_id": "SkeletonArchers", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "DreadKnights", "unit_size": "TROOP", "number": 1 },
+    { "unit_id": "SkeletonLegionaries", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Zombies", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Werewolves", "unit_size": "REGIMENT", "number": 1 }
+  ]
+}

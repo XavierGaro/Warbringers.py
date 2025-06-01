@@ -1,0 +1,454 @@
+{
+  "faction": "Orcs",
+  "units": [
+    {
+      "unit_id": "OrcMob",
+      "name": "Orc Mob",
+      "type": "Infantry",
+      "marker": "M",
+      "speed": 5,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Orc"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 85
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 130
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 25,
+          "nerve_wave": 21,
+          "nerve_rout": 23,
+          "points": 215
+        },
+        {
+          "unit_size": "LEGION",
+          "unit_strength": 5,
+          "attacks": 30,
+          "nerve_wave": 25,
+          "nerve_rout": 27,
+          "points": 300
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "unit_id": "OrcBrutes",
+      "name": "Orc Brutes",
+      "type": "Infantry",
+      "marker": "B",
+      "speed": 5,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Orc"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 15,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 160
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 30,
+          "nerve_wave": 22,
+          "nerve_rout": 24,
+          "points": 260
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "unit_id": "OrcGutrippers",
+      "name": "Orc Gutrippers",
+      "type": "Infantry",
+      "marker": "G",
+      "speed": 5,
+      "melee": 5,
+      "ranged": 5,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Orc"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 105
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 10,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 145
+        }
+      ],
+      "ranged_config": {
+        "name": "Throwing Axes",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 12,
+        "special_rules": []
+      },
+      "special_rules": [
+        "Vicious"
+      ]
+    },
+    {
+      "unit_id": "BoarRiders",
+      "name": "Boar Riders",
+      "type": "Cavalry",
+      "marker": "R",
+      "speed": 8,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Orc",
+        "Beast"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 125
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 16,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 190
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 32,
+          "nerve_wave": 20,
+          "nerve_rout": 22,
+          "points": 315
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "rule": "Thunderous Charge",
+          "value": 1
+        },
+        "Vicious"
+      ]
+    },
+    {
+      "unit_id": "OrcHeavyChariots",
+      "name": "Orc Heavy Chariots",
+      "type": "Chariot",
+      "marker": "C",
+      "speed": 7,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Orc"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 2,
+          "attacks": 8,
+          "nerve_wave": 11,
+          "nerve_rout": 13,
+          "points": 115
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 170
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 16,
+          "nerve_wave": 21,
+          "nerve_rout": 23,
+          "points": 280
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        {
+          "name": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "rule": "Thunderous Charge",
+          "value": 2
+        },
+        "Vicious"
+      ]
+    },
+    {
+      "unit_id": "Trolls",
+      "name": "Trolls",
+      "type": "Large Infantry",
+      "marker": "T",
+      "speed": 6,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Troll"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 9,
+          "nerve_wave": 14,
+          "nerve_rout": 17,
+          "points": 190
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 18,
+          "nerve_wave": 21,
+          "nerve_rout": 24,
+          "points": 315
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 2
+        },
+        {
+          "name": "Regeneration 5+",
+          "type": "SpecialRuleWithValue",
+          "rule": "Regeneration",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "unit_id": "RockLobber",
+      "name": "Rock Lobber",
+      "type": "War Engine",
+      "marker": "L",
+      "speed": 5,
+      "melee": 0,
+      "ranged": 5,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Orc",
+        "War Engine"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 0,
+          "attacks": 0,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 80
+        }
+      ],
+      "ranged_config": {
+        "name": "Lobbed Rock",
+        "ranged": 0,
+        "attacks": 1,
+        "range": 36,
+        "special_rules": [
+          {
+            "type": "SpecialRuleWithRandom",
+            "name": "Blast",
+            "rule": "Blast",
+            "dice": {
+              "num": 1,
+              "max": 6,
+              "mod": 0
+            }
+          },
+          "Shattering",
+          "Reload",
+          "Ignore Cover"
+        ]
+      },
+      "special_rules": []
+    },
+    {
+      "unit_id": "WarlordOnGoreBoar",
+      "name": "Warlord on Gore Boar",
+      "type": "Cavalry",
+      "marker": "W",
+      "speed": 8,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Orc",
+        "Hero"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 5,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 140
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 2
+        },
+        "Inspiring",
+        "Individual"
+      ]
+    },
+    {
+      "unit_id": "BlackOrcChampion",
+      "name": "Black Orc Champion",
+      "type": "Infantry",
+      "marker": "O",
+      "speed": 5,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 2,
+      "keywords": [
+        "Orc",
+        "Hero"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 6,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 110
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        "Duelist",
+        "Individual"
+      ]
+    },
+    {
+      "unit_id": "WarlordOnWyvern",
+      "name": "Warlord on Wyvern",
+      "type": "Large Cavalry",
+      "marker": "Y",
+      "speed": 10,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 4,
+      "keywords": [
+        "Orc",
+        "Hero",
+        "Beast"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 240
+        }
+      ],
+      "special_rules": [
+        "Fly",
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        "Inspiring",
+        "Individual",
+        {
+          "name": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "rule": "Thunderous Charge",
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

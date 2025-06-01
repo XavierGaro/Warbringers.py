@@ -1,0 +1,531 @@
+{
+  "faction": "Undead",
+  "units": [
+    {
+      "unit_id": "SkeletonLegionaries",
+      "name": "Skeleton Legionaries",
+      "type": "Infantry",
+      "marker": "L",
+      "speed": 4,
+      "melee": 5,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Undead",
+        "Skeleton"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 0,
+          "nerve_rout": 13,
+          "points": 85
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 15,
+          "nerve_wave": 0,
+          "nerve_rout": 15,
+          "points": 120
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 30,
+          "nerve_wave": 0,
+          "nerve_rout": 18,
+          "points": 195
+        },
+        {
+          "unit_size": "LEGION",
+          "unit_strength": 5,
+          "attacks": 45,
+          "nerve_wave": 0,
+          "nerve_rout": 21,
+          "points": 290
+        }
+      ],
+      "special_rules": [
+        "Shambling",
+        "Phalanx"
+      ]
+    },
+    {
+      "unit_id": "SkeletonArchers",
+      "name": "Skeleton Archers",
+      "type": "Infantry",
+      "marker": "A",
+      "speed": 4,
+      "melee": 6,
+      "ranged": 6,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Undead",
+        "Skeleton"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 0,
+          "nerve_rout": 11,
+          "points": 80
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 0,
+          "nerve_rout": 13,
+          "points": 115
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 25,
+          "nerve_wave": 0,
+          "nerve_rout": 16,
+          "points": 190
+        }
+      ],
+      "ranged_config": {
+        "name": "Ancient Bow",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 24,
+        "special_rules": []
+      },
+      "special_rules": [
+        "Shambling"
+      ]
+    },
+    {
+      "unit_id": "Zombies",
+      "name": "Zombies",
+      "type": "Infantry",
+      "marker": "Z",
+      "speed": 4,
+      "melee": 6,
+      "ranged": 0,
+      "defense": 3,
+      "height": 2,
+      "keywords": [
+        "Undead",
+        "Zombie"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 15,
+          "nerve_wave": 0,
+          "nerve_rout": 16,
+          "points": 120
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 30,
+          "nerve_wave": 0,
+          "nerve_rout": 18,
+          "points": 180
+        },
+        {
+          "unit_size": "LEGION",
+          "unit_strength": 5,
+          "attacks": 45,
+          "nerve_wave": 0,
+          "nerve_rout": 21,
+          "points": 270
+        }
+      ],
+      "special_rules": [
+        "Shambling",
+        {
+          "name": "Regeneration 6+",
+          "type": "SpecialRuleWithValue",
+          "rule": "Regeneration",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "unit_id": "DreadKnights",
+      "name": "Dread Knights",
+      "type": "Cavalry",
+      "marker": "D",
+      "speed": 8,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Undead",
+        "Vampire"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 11,
+          "nerve_rout": 13,
+          "points": 155
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 16,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 230
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 32,
+          "nerve_wave": 22,
+          "nerve_rout": 24,
+          "points": 380
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "rule": "Thunderous Charge",
+          "value": 1
+        },
+        {
+          "name": "Lifeleech",
+          "type": "SpecialRuleWithValue",
+          "rule": "Lifeleech",
+          "value": 1
+        },
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "GraveGuardians",
+      "name": "Grave Guardians",
+      "type": "Heavy Infantry",
+      "marker": "G",
+      "speed": 5,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 5,
+      "height": 2,
+      "keywords": [
+        "Undead",
+        "Wight"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 210
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 25,
+          "nerve_wave": 22,
+          "nerve_rout": 24,
+          "points": 335
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        {
+          "name": "Lifeleech",
+          "type": "SpecialRuleWithValue",
+          "rule": "Lifeleech",
+          "value": 1
+        },
+        "Shambling",
+        "Big Shield"
+      ]
+    },
+    {
+      "unit_id": "Wraiths",
+      "name": "Wraiths",
+      "type": "Infantry",
+      "marker": "I",
+      "speed": 7,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 5,
+      "height": 2,
+      "keywords": [
+        "Undead",
+        "Spectral"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 2,
+          "attacks": 10,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 150
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 3,
+          "attacks": 20,
+          "nerve_wave": 21,
+          "nerve_rout": 23,
+          "points": 245
+        }
+      ],
+      "special_rules": [
+        "Fly",
+        "Shambling",
+        {
+          "name": "Lifeleech",
+          "type": "SpecialRuleWithValue",
+          "rule": "Lifeleech",
+          "value": 1
+        },
+        "Stealthy"
+      ]
+    },
+    {
+      "unit_id": "Werewolves",
+      "name": "Werewolves",
+      "type": "Monstrous Infantry",
+      "marker": "M",
+      "speed": 9,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 4,
+      "height": 3,
+      "keywords": [
+        "Undead",
+        "Beast"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 9,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 210
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 18,
+          "nerve_wave": 22,
+          "nerve_rout": 24,
+          "points": 345
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        {
+          "name": "Regeneration 5+",
+          "type": "SpecialRuleWithValue",
+          "rule": "Regeneration",
+          "value": 5
+        },
+        "Vicious",
+        "Pathfinder"
+      ]
+    },
+    {
+      "unit_id": "LichKingOnBoneDragon",
+      "name": "Lich King on Bone Dragon",
+      "type": "Titan",
+      "marker": "K",
+      "speed": 10,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 6,
+      "height": 6,
+      "keywords": [
+        "Undead",
+        "Hero",
+        "Dragon"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 17,
+          "nerve_rout": 19,
+          "points": 310
+        }
+      ],
+      "special_rules": [
+        "Fly",
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 3
+        },
+        "Inspiring",
+        "Individual",
+        {
+          "name": "Lifeleech",
+          "type": "SpecialRuleWithValue",
+          "rule": "Lifeleech",
+          "value": 1
+        },
+        "Dread",
+        {
+          "name": "Regeneration 5+",
+          "type": "SpecialRuleWithValue",
+          "rule": "Regeneration",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "unit_id": "RevenantKingOnSteed",
+      "name": "Revenant King on Steed",
+      "type": "Cavalry",
+      "marker": "V",
+      "speed": 8,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Undead",
+        "Hero",
+        "Wight"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 5,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 150
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        "Inspiring",
+        "Individual",
+        {
+          "name": "Lifeleech",
+          "type": "SpecialRuleWithValue",
+          "rule": "Lifeleech",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "unit_id": "Banshee",
+      "name": "Banshee",
+      "type": "Infantry",
+      "marker": "N",
+      "speed": 6,
+      "melee": 5,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Undead",
+        "Hero",
+        "Spectral"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 0,
+          "attacks": 1,
+          "nerve_wave": 11,
+          "nerve_rout": 13,
+          "points": 105
+        }
+      ],
+      "special_rules": [
+        "Fly",
+        "Dread",
+        "Duelist",
+        "Individual",
+        "Stealthy"
+      ]
+    },
+    {
+      "unit_id": "SkullThrower",
+      "name": "Skull Thrower",
+      "type": "War Engine",
+      "marker": "U",
+      "speed": 5,
+      "melee": 0,
+      "ranged": 5,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Undead",
+        "War Engine"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 1,
+          "nerve_wave": 0,
+          "nerve_rout": 10,
+          "points": 95
+        }
+      ],
+      "ranged_config": {
+        "name": "Skull Ammunition",
+        "ranged": 0,
+        "attacks": 1,
+        "range": 48,
+        "special_rules": [
+          {
+            "type": "SpecialRuleWithRandom",
+            "name": "Blast",
+            "rule": "Blast",
+            "dice": {
+              "num": 1,
+              "max": 6,
+              "mod": 0
+            }
+          },
+          "Ignore Cover",
+          "Shattering",
+          "Reload"
+        ]
+      },
+      "special_rules": [
+        "Shambling"
+      ]
+    }
+  ]
+}

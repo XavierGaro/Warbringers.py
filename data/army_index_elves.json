@@ -1,0 +1,515 @@
+{
+  "faction": "Elves",
+  "units": [
+    {
+      "unit_id": "ElvenWarriors",
+      "name": "Elven Warriors",
+      "type": "Infantry",
+      "marker": "W",
+      "speed": 6,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Elf"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 90
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 140
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 25,
+          "nerve_wave": 21,
+          "nerve_rout": 23,
+          "points": 230
+        },
+        {
+          "unit_size": "LEGION",
+          "unit_strength": 5,
+          "attacks": 30,
+          "nerve_wave": 25,
+          "nerve_rout": 27,
+          "points": 320
+        }
+      ],
+      "special_rules": [
+        "Phalanx",
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "ShadowWarriors",
+      "name": "Shadow Warriors",
+      "type": "Infantry",
+      "marker": "S",
+      "speed": 6,
+      "melee": 5,
+      "ranged": 4,
+      "defense": 3,
+      "height": 2,
+      "keywords": [
+        "Elf",
+        "Tracker"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 135
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 10,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 180
+        }
+      ],
+      "ranged_config": {
+        "name": "Elven Bow",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 24,
+        "special_rules": [
+          "Steady Aim"
+        ]
+      },
+      "special_rules": [
+        "Elite",
+        "Pathfinder",
+        "Stealthy"
+      ]
+    },
+    {
+      "unit_id": "Swordmasters",
+      "name": "Swordmasters",
+      "type": "Infantry",
+      "marker": "M",
+      "speed": 6,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Elf"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 11,
+          "nerve_rout": 13,
+          "points": 125
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 175
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 25,
+          "nerve_wave": 22,
+          "nerve_rout": 24,
+          "points": 285
+        }
+      ],
+      "special_rules": [
+        "Elite",
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        "Ensnare"
+      ]
+    },
+    {
+      "unit_id": "ElvenLancers",
+      "name": "Elven Lancers",
+      "type": "Cavalry",
+      "marker": "L",
+      "speed": 9,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Elf"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 11,
+          "nerve_rout": 13,
+          "points": 140
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 16,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 210
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "rule": "Thunderous Charge",
+          "value": 2
+        },
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "Treants",
+      "name": "Treants",
+      "type": "Large Infantry",
+      "marker": "T",
+      "speed": 6,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Verdant"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 2,
+          "attacks": 9,
+          "nerve_wave": 0,
+          "nerve_rout": 14,
+          "points": 120
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 3,
+          "attacks": 18,
+          "nerve_wave": 0,
+          "nerve_rout": 17,
+          "points": 200
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        "Pathfinder",
+        "Shambling",
+        {
+          "name": "Regeneration 5+",
+          "type": "SpecialRuleWithValue",
+          "rule": "Regeneration",
+          "value": 5
+        },
+        "Iron Resolve"
+      ]
+    },
+    {
+      "unit_id": "NobleLordOnHorse",
+      "name": "Noble Lord on Horse",
+      "type": "Cavalry",
+      "marker": "N",
+      "speed": 9,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Elf",
+        "Hero"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 5,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 135
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        {
+          "name": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "rule": "Thunderous Charge",
+          "value": 1
+        },
+        "Individual",
+        "Inspiring",
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "ElvenKingOnDragon",
+      "name": "Elven King on Dragon",
+      "type": "Titan",
+      "marker": "K",
+      "speed": 10,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 6,
+      "height": 6,
+      "keywords": [
+        "Elf",
+        "Hero",
+        "Draconic"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 17,
+          "nerve_rout": 19,
+          "points": 320
+        }
+      ],
+      "special_rules": [
+        "Fly",
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 3
+        },
+        "Inspiring",
+        "Elite",
+        "Individual",
+        "Dread",
+        {
+          "name": "Regeneration 5+",
+          "type": "SpecialRuleWithValue",
+          "rule": "Regeneration",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "unit_id": "RepeaterBoltThrower",
+      "name": "Repeater Bolt Thrower",
+      "type": "War Engine",
+      "marker": "B",
+      "speed": 6,
+      "melee": 0,
+      "ranged": 4,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Elf",
+        "War Engine"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 0,
+          "attacks": 0,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 95
+        }
+      ],
+      "ranged_config": {
+        "name": "Repeating Bolts",
+        "ranged": 0,
+        "attacks": 2,
+        "range": 36,
+        "special_rules": [
+          {
+            "type": "SpecialRuleWithRandom",
+            "name": "Blast",
+            "description": "Generates a random number of hits (D3).",
+            "rule": "Blast",
+            "dice": {
+              "num": 1,
+              "max": 3,
+              "mod": 0
+            }
+          },
+          {
+            "name": "Piercing",
+            "type": "SpecialRuleWithValue",
+            "rule": "Piercing",
+            "value": 2
+          },
+          "Reload"
+        ]
+      },
+      "special_rules": []
+    },
+    {
+      "unit_id": "ElvenAssassin",
+      "name": "Elven Assassin",
+      "type": "Infantry",
+      "marker": "X",
+      "speed": 6,
+      "melee": 4,
+      "ranged": 4,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Elf",
+        "Hero"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 0,
+          "attacks": 5,
+          "nerve_wave": 11,
+          "nerve_rout": 13,
+          "points": 100
+        }
+      ],
+      "ranged_config": {
+        "name": "Assassin's Bow",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 24,
+        "special_rules": [
+          "Steady Aim"
+        ]
+      },
+      "special_rules": [
+        "Duelist",
+        "Individual",
+        "Stealthy"
+      ]
+    },
+    {
+      "unit_id": "ElvenArchers",
+      "name": "Elven Archers",
+      "type": "Infantry",
+      "marker": "A",
+      "speed": 6,
+      "melee": 5,
+      "ranged": 4,
+      "defense": 3,
+      "height": 2,
+      "keywords": [
+        "Elf"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 9,
+          "nerve_rout": 11,
+          "points": 95
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 10,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 135
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 20,
+          "nerve_wave": 20,
+          "nerve_rout": 22,
+          "points": 225
+        }
+      ],
+      "ranged_config": {
+        "name": "Elven Bow",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 24,
+        "special_rules": []
+      },
+      "special_rules": [
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "LightChariots",
+      "name": "Light Chariots",
+      "type": "Chariot",
+      "marker": "C",
+      "speed": 9,
+      "melee": 5,
+      "ranged": 5,
+      "defense": 4,
+      "height": 3,
+      "keywords": [
+        "Elf",
+        "Chariot"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 2,
+          "attacks": 8,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 110
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 160
+        }
+      ],
+      "ranged_config": {
+        "name": "Elven Bow",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 24,
+        "special_rules": []
+      },
+      "special_rules": [
+        "Elite"
+      ]
+    }
+  ]
+}

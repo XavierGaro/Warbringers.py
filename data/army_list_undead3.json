@@ -1,0 +1,17 @@
+{
+  "faction": "Undead",
+  "name": "Undead Army C (Lich King's Legion)",
+  "army_rows": [
+    { "unit_id": "LichKingOnBoneDragon", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "SkeletonLegionaries", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "SkeletonArchers", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "Zombies", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "DreadKnights", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "GraveGuardians", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Wraiths", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Werewolves", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "RevenantKingOnSteed", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "Banshee", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "SkullThrower", "unit_size": "SINGLE", "number": 2 }
+  ]
+}

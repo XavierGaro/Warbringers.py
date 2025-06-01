@@ -1,0 +1,27 @@
+# Default Configuration for ProgressiveWideningMCTSAgent
+agent_type: ProgressiveWideningMCTSAgent
+
+mcts_config: # Uses ProgressiveWideningMCTSConfig which inherits from MCTSConfig
+  iterations: 10000
+  exploration_weight: 1.414 # sqrt(2)
+  max_rollout_depth: 6
+  opponent_agent_name: "GreedyAgent" # Opponent model used during rollouts
+  sampling_bias: 0.8 # Bias for random action selection during rollout
+  discount_factor: 0.95
+  evaluation_multiplier: 100
+
+  # Specific parameters for ProgressiveWideningMCTSAgent
+  pw_alpha: 0.5 # Progressive Widening exponent
+  pw_C: 1.0     # Progressive Widening constant
+
+  # Evaluation strategy configuration
+  evaluation_strategy_name: "DomainEvaluationStrategy"
+  evaluation_strategy_config_params: {}
+
+  # Base SFP configuration (contained within MCTSConfig)
+  sfp_config:
+    movement_error_weight: 100.0
+    ranged_error_weight: 1.0
+    melee_error_weight: 25.0
+    time_limit_ms: 1000 # Default time limit, CLI value will override
+    seed: null 

@@ -1,0 +1,16 @@
+{
+  "faction": "Orcs",
+  "name": "Orcs Army C (Wyvern's Fury)",
+  "army_rows": [
+    { "unit_id": "WarlordOnWyvern", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "OrcMob", "unit_size": "LEGION", "number": 1 },
+    { "unit_id": "OrcBrutes", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "BoarRiders", "unit_size": "REGIMENT", "number": 2 },
+    { "unit_id": "OrcHeavyChariots", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Trolls", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "RockLobber", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "WarlordOnGoreBoar", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "BlackOrcChampion", "unit_size": "SINGLE", "number": 2 },
+    { "unit_id": "OrcGutrippers", "unit_size": "REGIMENT", "number": 1 }
+  ]
+}

@@ -1,0 +1,26 @@
+# Default Configuration for SamplingMCTSAgent
+agent_type: SamplingMCTSAgent
+
+mcts_config: # Uses SamplingMCTSConfig which inherits from MCTSConfig
+  iterations: 10000
+  exploration_weight: 1.414 # sqrt(2)
+  max_rollout_depth: 6
+  opponent_agent_name: "GreedyAgent" # Opponent model used during rollouts
+  sampling_bias: 0.8
+  discount_factor: 0.95
+  evaluation_multiplier: 100
+
+  # Specific parameter for SamplingMCTSAgent
+  samples_per_expansion: 25
+
+  # Evaluation strategy configuration
+  evaluation_strategy_name: "DomainEvaluationStrategy"
+  evaluation_strategy_config_params: {}
+
+  # Base SFP configuration (contained within MCTSConfig)
+  sfp_config:
+    movement_error_weight: 100.0
+    ranged_error_weight: 1.0
+    melee_error_weight: 25.0
+    time_limit_ms: 1000 # Default time limit, CLI value will override
+    seed: null 

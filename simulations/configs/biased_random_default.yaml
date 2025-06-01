@@ -1,0 +1,6 @@
+# Default Configuration for BiasedRandomAgent
+agent_type: BiasedRandomAgent
+
+# BiasedRandomAgent parameters
+biased_random_config:
+  seed: 42  # Use null for random seed each time, or specify a number for deterministic behavior

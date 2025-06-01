@@ -1,0 +1,463 @@
+{
+  "faction": "Humans",
+  "units": [
+    {
+      "unit_id": "CityGuard",
+      "name": "City Guard",
+      "type": "Infantry",
+      "marker": "G",
+      "speed": 5,
+      "melee": 5,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Human"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 85
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 125
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 25,
+          "nerve_wave": 21,
+          "nerve_rout": 23,
+          "points": 205
+        },
+        {
+          "unit_size": "LEGION",
+          "unit_strength": 5,
+          "attacks": 30,
+          "nerve_wave": 25,
+          "nerve_rout": 27,
+          "points": 290
+        }
+      ],
+      "special_rules": [
+        "Phalanx"
+      ]
+    },
+    {
+      "unit_id": "FootSoldiers",
+      "name": "Foot Soldiers",
+      "type": "Infantry",
+      "marker": "F",
+      "speed": 5,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Human"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 80
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 120
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 25,
+          "nerve_wave": 21,
+          "nerve_rout": 23,
+          "points": 200
+        },
+        {
+          "unit_size": "LEGION",
+          "unit_strength": 5,
+          "attacks": 30,
+          "nerve_wave": 25,
+          "nerve_rout": 27,
+          "points": 285
+        }
+      ],
+      "special_rules": []
+    },
+    {
+      "unit_id": "MarksmenCrossbows",
+      "name": "Marksmen Crossbows",
+      "type": "Infantry",
+      "marker": "X",
+      "speed": 5,
+      "melee": 5,
+      "ranged": 5,
+      "defense": 3,
+      "height": 2,
+      "keywords": [
+        "Human"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 90
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 10,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 130
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 20,
+          "nerve_wave": 20,
+          "nerve_rout": 22,
+          "points": 215
+        }
+      ],
+      "ranged_config": {
+        "name": "Crossbow",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 24,
+        "special_rules": [
+          {
+            "name": "Piercing",
+            "type": "SpecialRuleWithValue",
+            "rule": "Piercing",
+            "value": 1
+          },
+          "Reload"
+        ]
+      },
+      "special_rules": []
+    },
+    {
+      "unit_id": "Paladins",
+      "name": "Paladins",
+      "type": "Cavalry",
+      "marker": "P",
+      "speed": 8,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Human"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 11,
+          "nerve_rout": 13,
+          "points": 135
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 16,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 200
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 32,
+          "nerve_wave": 22,
+          "nerve_rout": 24,
+          "points": 335
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "rule": "Thunderous Charge",
+          "value": 2
+        },
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "OgreGuard",
+      "name": "Ogre Guard",
+      "type": "Large Infantry",
+      "marker": "O",
+      "speed": 6,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Ogre"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 9,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 180
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 18,
+          "nerve_wave": 22,
+          "nerve_rout": 24,
+          "points": 295
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "unit_id": "IronCannon",
+      "name": "Iron Cannon",
+      "type": "War Engine",
+      "marker": "C",
+      "speed": 5,
+      "melee": 0,
+      "ranged": 5,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Human",
+        "War Engine"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 0,
+          "attacks": 0,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 90
+        }
+      ],
+      "ranged_config": {
+        "name": "Cannonball",
+        "ranged": 0,
+        "attacks": 1,
+        "range": 48,
+        "special_rules": [
+          {
+            "type": "SpecialRuleWithRandom",
+            "name": "Blast",
+            "description": "Generates a random number of hits (D3).",
+            "rule": "Blast",
+            "dice": {
+              "num": 1,
+              "max": 6,
+              "mod": 0
+            }
+          },
+          {
+            "name": "Piercing",
+            "type": "SpecialRuleWithValue",
+            "rule": "Piercing",
+            "value": 3
+          },
+          "Reload",
+          "Shattering"
+        ]
+      },
+      "special_rules": []
+    },
+    {
+      "unit_id": "PegasusLord",
+      "name": "Pegasus Lord",
+      "type": "Large Cavalry",
+      "marker": "L",
+      "speed": 10,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 4,
+      "keywords": [
+        "Human",
+        "Hero",
+        "Beast"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 7,
+          "nerve_wave": 16,
+          "nerve_rout": 18,
+          "points": 270
+        }
+      ],
+      "special_rules": [
+        "Fly",
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 2
+        },
+        "Inspiring",
+        "Individual",
+        {
+          "name": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "rule": "Thunderous Charge",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "unit_id": "VeteranDuelist",
+      "name": "Veteran Duelist",
+      "type": "Infantry",
+      "marker": "V",
+      "speed": 5,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 2,
+      "keywords": [
+        "Human",
+        "Hero"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 6,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 105
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        "Duelist",
+        "Individual"
+      ]
+    },
+    {
+      "unit_id": "HighPaladinOnHorse",
+      "name": "High Paladin on Horse",
+      "type": "Cavalry",
+      "marker": "H",
+      "speed": 8,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Human",
+        "Hero"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 6,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 160
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        {
+          "name": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "rule": "Thunderous Charge",
+          "value": 2
+        },
+        "Inspiring",
+        "Individual",
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "HorseArchers",
+      "name": "Horse Archers",
+      "type": "Cavalry",
+      "marker": "R",
+      "speed": 8,
+      "melee": 5,
+      "ranged": 5,
+      "defense": 4,
+      "height": 3,
+      "keywords": [
+        "Human"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 100
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 10,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 160
+        }
+      ],
+      "ranged_config": {
+        "name": "Shortbow",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 24,
+        "special_rules": []
+      },
+      "special_rules": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Default Configuration for OSLAAnytimeAgent
+agent_type: OSLAAnytimeAgent
+
+# OSLAAnytimeAgent specific parameters
+osla_anytime_config:
+  exhaustive_threshold: 500  # If fewer combinations than this, evaluate all
+  sampling_bias: 0.8  # Probability of using biased vs. uniform sampling (0.0-1.0)
+
+# SFPEvaluationConfig parameters (inherited from OSLAConfig)
+sfp_config:
+  movement_error_weight: 100.0
+  ranged_error_weight: 1.0
+  melee_error_weight: 25.0
+  time_limit_ms: 1000  # Default time limit, CLI value will override
+  seed: null  # Use null for random seed each time, or specify a number for deterministic behavior 

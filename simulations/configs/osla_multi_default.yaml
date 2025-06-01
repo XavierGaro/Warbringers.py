@@ -1,0 +1,14 @@
+# Default Configuration for OSLAMultiAgent
+agent_type: OSLAMultiAgent
+
+# OSLAMultiAgent specific parameters
+osla_multi_config:
+  max_combinations: 2000  # Maximum number of combinations to evaluate
+
+# SFPEvaluationConfig parameters (inherited from OSLAConfig)
+sfp_config:
+  movement_error_weight: 100.0
+  ranged_error_weight: 1.0
+  melee_error_weight: 25.0
+  time_limit_ms: 1000  # Default time limit, CLI value will override
+  seed: null  # Use null for random seed each time, or specify a number for deterministic behavior 

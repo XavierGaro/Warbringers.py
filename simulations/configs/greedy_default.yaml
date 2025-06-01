@@ -1,0 +1,5 @@
+# Default Configuration for GreedyAgent
+agent_type: GreedyAgent
+
+# GreedyAgent doesn't require any specific configuration parameters
+# It's included here for consistency with other agent configuration files 

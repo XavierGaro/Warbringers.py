@@ -1,0 +1,11 @@
+{
+  "faction": "Elves",
+  "name": "Elves Army A (Balanced Force)",
+  "army_rows": [
+    { "unit_id": "ElvenArchers", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "ElvenLancers", "unit_size": "TROOP", "number": 1 },
+    { "unit_id": "ElvenWarriors", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "ElvenWarriors", "unit_size": "TROOP", "number": 1 },
+    { "unit_id": "Treants", "unit_size": "REGIMENT", "number": 1 }
+  ]
+}

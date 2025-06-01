@@ -1,0 +1,9 @@
+{
+  "faction": "Test",
+  "name": "Test Army 1",
+  "army_rows": [
+    { "unit_id": "KindredWarriors", "unit_size": "REGIMENT", "number": 2 },
+    { "unit_id": "KindredGladestalkers", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "CentaurCavalry", "unit_size": "TROOP", "number": 1 }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "faction": "Humans",
+  "name": "Humans Army A (Combined Arms)",
+  "army_rows": [
+    { "unit_id": "MarksmenCrossbows", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Paladins", "unit_size": "TROOP", "number": 1 },
+    { "unit_id": "CityGuard", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "CityGuard", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "FootSoldiers", "unit_size": "REGIMENT", "number": 1 }
+  ]
+}

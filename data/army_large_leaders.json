@@ -1,0 +1,17 @@
+{
+  "faction": "Elves",
+  "name": "Elves Army C (Dragon Host)",
+  "army_rows": [
+    { "unit_id": "ElvenKingOnDragon", "unit_size": "SINGLE", "number": 1 },
+    { "unit_id": "ElvenWarriors", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "ElvenWarriors", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "ShadowWarriors", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Swordmasters", "unit_size": "HORDE", "number": 1 },
+    { "unit_id": "ElvenLancers", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "LightChariots", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "Treants", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "RepeaterBoltThrower", "unit_size": "SINGLE", "number": 2 },
+    { "unit_id": "ElvenArchers", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "NobleLordOnHorse", "unit_size": "SINGLE", "number": 1 }
+  ]
+}

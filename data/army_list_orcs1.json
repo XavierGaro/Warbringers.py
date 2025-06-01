@@ -1,0 +1,10 @@
+{
+  "faction": "Orcs",
+  "name": "Orcs Army A (Brute Force)",
+  "army_rows": [
+    { "unit_id": "OrcGutrippers", "unit_size": "REGIMENT", "number": 1 },
+    { "unit_id": "BoarRiders", "unit_size": "TROOP", "number": 1 },
+    { "unit_id": "OrcMob", "unit_size": "REGIMENT", "number": 2 },
+    { "unit_id": "Trolls", "unit_size": "REGIMENT", "number": 1 }
+  ]
+}

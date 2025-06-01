@@ -1,0 +1,25 @@
+# Default Configuration for EAAgent
+agent_type: EAAgent
+
+ea_config:
+  population_size: 100
+  generations: 20
+  tournament_size: 3
+  elitism: 5
+  crossover_rate: 0.7
+  mutation_rate: 0.1
+  crossover_operator: 'two_point' # Options: 'single_point', 'two_point', 'uniform'
+  sampling_bias: 0.8
+  diversity_factor: 0.01
+
+  # Evaluation strategy configuration
+  evaluation_strategy_name: "DomainEvaluationStrategy" # Options: DomainEvaluationStrategy, TacticalAdvantageEvaluationStrategy
+  evaluation_strategy_config_params: {} # Use strategy defaults
+
+  # Base SFP configuration (contained within EAConfig)
+  sfp_config:
+    movement_error_weight: 100.0
+    ranged_error_weight: 1.0
+    melee_error_weight: 25.0
+    time_limit_ms: 1000 # Default time limit, CLI value will override
+    seed: null 

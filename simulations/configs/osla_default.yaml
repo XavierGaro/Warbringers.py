@@ -1,0 +1,12 @@
+# Default Configuration for OSLAAgent (uses SFPEvaluationConfig)
+agent_type: OSLAAgent
+
+# SFPEvaluationConfig parameters
+sfp_config:
+  movement_error_weight: 100.0
+  ranged_error_weight: 1.0
+  melee_error_weight: 25.0
+  time_limit_ms: 1000 # Default time limit, CLI value will override
+  seed: null
+  # evaluation_strategy: Not explicitly set, uses default
+  # evaluation_strategy_config_params: {} 

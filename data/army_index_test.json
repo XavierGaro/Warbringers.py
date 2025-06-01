@@ -1,0 +1,499 @@
+{
+  "faction": "Test",
+  "units": [
+    {
+      "unit_id": "BoltThrower",
+      "name": "Elven Bolt Thrower",
+      "type": "War Engine",
+      "marker": "B",
+      "speed": 6,
+      "melee": 0,
+      "ranged": 4,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Elf",
+        "Kindred"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 0,
+          "attacks": 2,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 90
+        }
+      ],
+      "ranged_config": {
+        "name": "Elven Bolt Thrower",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 48,
+        "vfx": "BallistaProjectile",
+        "special_rules": [
+          {
+            "type": "SpecialRuleWithRandom",
+            "name": "Blast",
+            "description": "Generates a random number of hits (D3).",
+            "rule": "Blast",
+            "dice": {
+              "num": 1,
+              "max": 3,
+              "mod": 0
+            }
+          },
+          {
+            "type": "SpecialRuleWithValue",
+            "name": "Piercing",
+            "description": "Reduces the enemy's armor by 3 when calculating wounds.",
+            "rule": "Piercing",
+            "value": 3
+          },
+          "Ignore Cover",
+          "Reload",
+          "Shattering"
+        ]
+      }
+    },
+    {
+      "unit_id": "CentaurCavalry",
+      "name": "Elven Centaur Cavalry",
+      "type": "Cavalry",
+      "marker": "C",
+      "speed": 10,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 4,
+      "height": 3,
+      "keywords": [
+        "Elf",
+        "Beast"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 11,
+          "nerve_rout": 13,
+          "points": 140
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 16,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 215
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Thunderous Charge",
+          "description": "",
+          "rule": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "value": 2
+        },
+        "Pathfinder",
+        "Vicious",
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "DragonKindredLord",
+      "name": "Elven Dragon Kindred Lord",
+      "type": "Titan",
+      "marker": "D",
+      "speed": 10,
+      "melee": 3,
+      "ranged": 4,
+      "defense": 5,
+      "height": 6,
+      "keywords": [
+        "Elf",
+        "Draconic"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 17,
+          "nerve_rout": 19,
+          "points": 305
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 3
+        },
+        "Fly",
+        "Inspiring",
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "ElvenKing",
+      "name": "Elven King",
+      "type": "Infantry",
+      "marker": "K",
+      "speed": 6,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 2,
+      "keywords": [
+        "Elf"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 0,
+          "attacks": 5,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 100
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        "Individual",
+        "Inspiring",
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "ForestGuard",
+      "name": "Forest Guard",
+      "type": "Infantry",
+      "marker": "E",
+      "speed": 6,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Elf",
+        "Tracker"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 11,
+          "nerve_rout": 13,
+          "points": 105
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 165
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 25,
+          "nerve_wave": 22,
+          "nerve_rout": 24,
+          "points": 270
+        }
+      ],
+      "special_rules": [
+        "Elite",
+        {
+          "name": "Thunderous Charge",
+          "description": "",
+          "rule": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "value": 1
+        },
+        "Pathfinder"
+      ]
+    },
+    {
+      "unit_id": "ForestShamblers",
+      "name": "Forest Shamblers",
+      "type": "Large Infantry",
+      "marker": "T",
+      "speed": 6,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 5,
+      "height": 3,
+      "keywords": [
+        "Verdant"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 2,
+          "attacks": 9,
+          "nerve_wave": 0,
+          "nerve_rout": 14,
+          "points": 120
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 3,
+          "attacks": 18,
+          "nerve_wave": 0,
+          "nerve_rout": 17,
+          "points": 200
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        "Pathfinder",
+        "Shambling"
+      ]
+    },
+    {
+      "unit_id": "KindredGladestalkers",
+      "name": "Kindred Gladestalkers",
+      "type": "Infantry",
+      "marker": "A",
+      "speed": 6,
+      "melee": 4,
+      "ranged": 4,
+      "defense": 3,
+      "height": 2,
+      "keywords": [
+        "Elf",
+        "Kindred",
+        "Tracker"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 8,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 130
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 10,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 175
+        }
+      ],
+      "ranged_config": {
+        "name": "Elven Bow",
+        "ranged": 0,
+        "attacks": 0,
+        "range": 24,
+        "vfx": "ArrowVolleyProjectile",
+        "special_rules": [
+          "Steady Aim"
+        ]
+      },
+      "special_rules": [
+        "Elite",
+        "Pathfinder"
+      ]
+    },
+    {
+      "unit_id": "KindredTallspears",
+      "name": "Kindred Tallspears",
+      "type": "Infantry",
+      "marker": "S",
+      "speed": 6,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Elf",
+        "Kindred"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 12,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 90
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 15,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 140
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 30,
+          "nerve_wave": 21,
+          "nerve_rout": 23,
+          "points": 230
+        }
+      ],
+      "special_rules": [
+        "Phalanx",
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "KindredWarriors",
+      "name": "Kindred Warriors",
+      "type": "Infantry",
+      "marker": "W",
+      "speed": 6,
+      "melee": 4,
+      "ranged": 0,
+      "defense": 4,
+      "height": 2,
+      "keywords": [
+        "Elf",
+        "Kindred"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "TROOP",
+          "unit_strength": 1,
+          "attacks": 10,
+          "nerve_wave": 10,
+          "nerve_rout": 12,
+          "points": 80
+        },
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 3,
+          "attacks": 12,
+          "nerve_wave": 14,
+          "nerve_rout": 16,
+          "points": 120
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 4,
+          "attacks": 25,
+          "nerve_wave": 21,
+          "nerve_rout": 23,
+          "points": 200
+        }
+      ],
+      "special_rules": [
+        "Elite"
+      ]
+    },
+    {
+      "unit_id": "LordOnDrakon",
+      "name": "Elf Lord on Drakon",
+      "type": "Large Cavalry",
+      "marker": "R",
+      "speed": 10,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 4,
+      "keywords": [
+        "Elf",
+        "Beast"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "SINGLE",
+          "unit_strength": 0,
+          "attacks": 5,
+          "nerve_wave": 13,
+          "nerve_rout": 15,
+          "points": 160
+        }
+      ],
+      "special_rules": [
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        "Inspiring",
+        "Elite",
+        {
+          "name": "Thunderous Charge",
+          "description": "",
+          "rule": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "unit_id": "OwlRiders",
+      "name": "Owl Riders (Flying)",
+      "type": "Large Cavalry",
+      "marker": "F",
+      "speed": 10,
+      "melee": 3,
+      "ranged": 0,
+      "defense": 5,
+      "height": 4,
+      "keywords": [
+        "Elf",
+        "Beast"
+      ],
+      "stat_block_configs": [
+        {
+          "unit_size": "REGIMENT",
+          "unit_strength": 2,
+          "attacks": 9,
+          "nerve_wave": 12,
+          "nerve_rout": 14,
+          "points": 165
+        },
+        {
+          "unit_size": "HORDE",
+          "unit_strength": 3,
+          "attacks": 18,
+          "nerve_wave": 15,
+          "nerve_rout": 17,
+          "points": 275
+        }
+      ],
+      "special_rules": [
+        "Fly",
+        {
+          "name": "Crushing Strength",
+          "type": "SpecialRuleWithValue",
+          "rule": "Crushing Strength",
+          "value": 1
+        },
+        {
+          "name": "Thunderous Charge",
+          "description": "",
+          "rule": "Thunderous Charge",
+          "type": "SpecialRuleWithValue",
+          "value": 1
+        },
+        "Elite"
+      ]
+    }
+  ]
+}

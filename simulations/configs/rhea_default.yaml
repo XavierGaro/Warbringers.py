@@ -1,0 +1,29 @@
+# Default Configuration for RHEAAgent
+agent_type: rhea
+
+rhea_config:
+  population_size: 100
+  generations: 5
+  horizon: 3
+  tournament_size: 3
+  elitism: 1
+  crossover_rate: 0.7
+  mutation_rate: 0.1
+  crossover_operator: 'two_point' # Options: 'single_point', 'two_point', 'uniform'
+  sampling_bias: 0.8
+  opponent_agent_name: "GreedyAgent"
+  discount_factor: 0.95
+  shift_buffer_behaviour: "BEST_INDIVIDUAL" # Options: BEST_INDIVIDUAL, RANDOM_INDIVIDUAL, MEAN_FITNESS
+  use_rolling_window: true
+
+  # Evaluation strategy configuration
+  evaluation_strategy_name: "DomainEvaluationStrategy"
+  evaluation_strategy_config_params: {}
+
+  # Base SFP configuration (contained within RHEAConfig)
+  sfp_config:
+    movement_error_weight: 100.0
+    ranged_error_weight: 1.0
+    melee_error_weight: 25.0
+    time_limit_ms: 1000 # Default time limit, CLI value will override
+    seed: null 
