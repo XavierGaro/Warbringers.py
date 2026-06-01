@@ -25,7 +25,7 @@ class MCTSConfig:  # Config base
     exploration_weight: float = 1.41
 
     # Maximum depth for simulations
-    max_rollout_depth: int = 6  # In this case, we're counting phases, not complete turns (own + opponent)
+    max_rollout_depth: int = 3  # In this case, we're counting phases, not complete turns (own + opponent)
 
     # Agent to be used to simulate the opponent
     opponent_agent: Any = GreedyAgent()
