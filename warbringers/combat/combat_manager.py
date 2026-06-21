@@ -504,13 +504,17 @@ class CombatManager:
         # This tells us if the attacker is in front, behind, or beside the target
         attack_angle = np.dot(direction_to_target, target_forward)
 
-        # Determine attack direction based on angle
-        # If cosine > 0.5, attacker is in front (frontal attack)
-        # If cosine < -0.5, attacker is behind (rear attack)
-        # If between -0.5 and 0.5, attacker is beside (flank attack)
-        if attack_angle < -0.5:
+        # Determine attack direction using 90-degree quadrants centered on the
+        # target's facing. The boundary is at +-45 degrees, i.e. cos(45) = sqrt(0.5).
+        # Using +-0.5 (cos(60)) would yield 120-degree front/rear arcs and 60-degree
+        # flanks instead of the four equal 90-degree quadrants.
+        #   cosine < -cos(45): attacker is in front (frontal attack)
+        #   cosine >  cos(45): attacker is behind (rear attack)
+        #   otherwise:         attacker is beside (flank attack)
+        quadrant_threshold = np.sqrt(0.5)  # cos(45 degrees) ~= 0.7071
+        if attack_angle < -quadrant_threshold:
             return AttackDirection.FRONT
-        elif attack_angle > 0.5:
+        elif attack_angle > quadrant_threshold:
             return AttackDirection.REAR
         else:
             return AttackDirection.FLANK
